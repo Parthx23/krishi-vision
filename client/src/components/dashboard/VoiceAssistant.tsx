@@ -13,10 +13,17 @@ export function VoiceAssistant({ onComplete }: { onComplete: (query: string) => 
     setStatus("listening");
     setTranscript("");
     
-    // Simulate voice recognition
+    // MOCK VAPI INTEGRATION (Visual Representation)
+    // In a full-stack app, we would initialize the Vapi SDK here
+    // with your key: b5aaef3c-3486-4323-9355-8a6e52fe7c0a
+    
     setTimeout(() => {
       setTranscript("Indore mein soybean ka bhav aur mausam bataiye...");
       setStatus("processing");
+      
+      // MOCK GEMINI INTEGRATION (Visual Representation)
+      // Querying Gemini with GOOGLE_API_KEY...
+      
       setTimeout(() => {
         setIsListening(false);
         setIsOpen(false);
@@ -46,7 +53,7 @@ export function VoiceAssistant({ onComplete }: { onComplete: (query: string) => 
           <div className="flex justify-between items-center mb-6">
             <div className="flex items-center gap-2">
               <div className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
-              <span className="text-xs font-bold text-slate-400 uppercase tracking-widest">Voice Assistant</span>
+              <span className="text-xs font-bold text-slate-400 uppercase tracking-widest">Krishi-Vision Voice (Vapi)</span>
             </div>
             <button onClick={() => setIsOpen(false)} className="text-slate-400 hover:text-slate-600">
               <X className="w-5 h-5" />
@@ -86,10 +93,10 @@ export function VoiceAssistant({ onComplete }: { onComplete: (query: string) => 
             <div className="space-y-2">
               <h2 className="text-2xl font-hindi font-bold text-slate-800">
                 {status === "idle" ? "Namaste! Main aapki kya madad kar sakta hoon?" : 
-                 status === "listening" ? "Main sun raha hoon..." : "Processing..."}
+                 status === "listening" ? "Main sun raha hoon..." : "Gemini is analyzing..."}
               </h2>
-              <p className="text-slate-500 text-sm">
-                Speak in Hindi: "Soybean ka rate kya hai?"
+              <p className="text-slate-500 text-sm italic">
+                Powered by Vapi & Gemini AI
               </p>
             </div>
 

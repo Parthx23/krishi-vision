@@ -94,7 +94,7 @@ export function ChatArea() {
             className="space-y-4"
           >
             <div className="flex items-center gap-2 text-xs font-medium text-slate-400 uppercase tracking-widest pl-4">
-              AI Reasoning Engine
+              AI Reasoning Engine (Gemini)
               <div className="h-px bg-slate-200 flex-1" />
             </div>
 
