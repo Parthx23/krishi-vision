@@ -52,3 +52,7 @@ export const SCHEME_SUMMARY = {
     help: "Madad ke liye: Apne nikatmi CSC center par ja sakte hain"
   }
 };
+
+export const CROP_LIST = [
+  "Soybean", "Wheat", "Rice", "Cotton", "Maize", "Onion", "Potato", "Tomato"
+];

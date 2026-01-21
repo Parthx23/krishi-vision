@@ -1,14 +1,19 @@
 import { Header } from "@/components/layout/Header";
 import { ChatArea } from "@/components/dashboard/ChatArea";
 import { SchemeSummarizer } from "@/components/dashboard/SchemeSummarizer";
+import { VoiceAssistant } from "@/components/dashboard/VoiceAssistant";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { BrainCircuit, FileSearch } from "lucide-react";
 import bgPattern from "@assets/generated_images/subtle_topographical_map_pattern_in_light_sage_green.png";
 
 export default function Home() {
+  const handleVoiceQuery = (query: string) => {
+    // In a real app, this would trigger the analysis with the query
+    console.log("Voice query received:", query);
+  };
+
   return (
     <div className="min-h-screen bg-background relative font-sans">
-      {/* Background Pattern */}
       <div 
         className="fixed inset-0 z-0 opacity-40 pointer-events-none"
         style={{ 
@@ -19,6 +24,7 @@ export default function Home() {
       />
       
       <Header />
+      <VoiceAssistant onComplete={handleVoiceQuery} />
       
       <main className="container mx-auto px-4 py-8 relative z-10">
         <div className="mb-8 text-center max-w-lg mx-auto">
