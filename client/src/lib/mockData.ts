@@ -32,3 +32,23 @@ export const STEPS = [
   { id: 3, label: "Checking Mandi Prices", function: "getMandiPrice('Soybean', 'Indore')", status: "pending" },
   { id: 4, label: "Synthesizing Advice", status: "pending" }
 ];
+
+export const SCHEME_SUMMARY = {
+  title: "PM-Kisan Samman Nidhi Yojana",
+  hindi_content: {
+    meaning: [
+      "Har kisan ko ₹6,000 saal ke milte hain",
+      "यह राशि 3 बराबर किश्तों (₹2,000 प्रत्येक) में सीधे बैंक खाते में आती है"
+    ],
+    eligibility: [
+      "Zameen kisan ke naam honi chahiye",
+      "Chhote aur simant kisan iske patra hain"
+    ],
+    application_steps: [
+      "pmkisan.gov.in par jaaye",
+      "Aadhaar aur bank details bhare",
+      "E-KYC pura kare aur submit kare"
+    ],
+    help: "Madad ke liye: Apne nikatmi CSC center par ja sakte hain"
+  }
+};
